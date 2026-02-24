@@ -1,0 +1,19 @@
+[
+
+{
+    "id": 1,
+    "name": "Leanne Graham",
+    "email": "Sincere@april.biz",
+    "bio": "Assumenda harum mollitia neque",
+    "skils": ["react", "vue"],
+    "isOpenToWork": false
+},
+{
+    "id": 2,
+    "name": "Ervin Howell",
+    "email": "Shanna@melissa.tv",
+    "bio": "Assumenda harum mollitia neque",
+    "skils": ["angular"],
+    "isOpenToWork": true
+}
+]
